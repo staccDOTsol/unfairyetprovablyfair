@@ -592,7 +592,7 @@ async function onChange(e: any){
           This incentivizes people to hold, believe it or not. Search &apos;proof of weak hands.&apos;
           </div>
           <div>
-            Great! You&apos;ve done your DYOR! Also, @STACCArt.
+            Great! You&apos;ve done your DYOR! Also, @staccoverflow.
           </div>
           
           <div>Anywho, all of the royalties for this token go to a Hydra. At any time, perss the below button to see how much revenues you get ;)</div>

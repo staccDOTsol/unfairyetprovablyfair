@@ -10,7 +10,7 @@ export const Branding = () => (
       <Link isExternal href="https://metaplex.com">
         <Image h="9px" alt="Metaplex" src="/metaplex-logo.svg" />
       </Link>
-      <Link isExternal href="https://twitter.com/STACCart">
+      <Link isExternal href="https://twitter.com/staccoverflow">
         <Image h="9px" alt="Metaplex" src="/jare.png" />
       </Link>
     </HStack>

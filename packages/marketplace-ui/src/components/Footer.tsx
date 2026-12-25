@@ -15,8 +15,8 @@ const sections = [
     title: "Social",
     items: [
       {
-        title: "@STACCArt",
-        href: "https://twitter.com/STACCArt",
+        title: "@staccoverflow",
+        href: "https://twitter.com/staccoverflow",
       },
     ],
   },
