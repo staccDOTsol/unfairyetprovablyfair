@@ -397,3 +397,4 @@ This is the start of the changelog
 ### Changed
 
 ### Removed
+- 2026-12-29: Added GitHub Sponsors banner (one-time or monthly) at top of `README.md` and `.github/FUNDING.yml` (no code/proof files modified).
